@@ -1,6 +1,6 @@
 ## Game
 
-A tower defense game
+A tower defense game - Revamping for 2026
 
 ![Code](https://img.shields.io/badge/difficulty-intermediate-green.svg)
 
