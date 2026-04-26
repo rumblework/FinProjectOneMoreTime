@@ -18,7 +18,7 @@
 
         <fxgl.version>17.3</fxgl.version>
         <jfx.maven.plugin.version>0.0.6</jfx.maven.plugin.version>
-        <mainClassName>com.csafinal.basedefense.TowerDefenseApp</mainClassName>
+        <mainClassName>com.csafinal.basedefense.DropApp</mainClassName>
     </properties>
 
     <repositories>

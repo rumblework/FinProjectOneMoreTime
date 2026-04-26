@@ -257,7 +257,7 @@ public class DropApp extends GameApplication {
                 });
 
             }
-        }, KeyCode.S);
+        }, KeyCode.SPACE);
 
         getInput().addAction(new UserAction("SpawnBoss") {
             @Override
